@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VEIL Protocol · Experimental Wrapping Protocol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="VEIL home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>VEIL</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-panel" id="navPanel">
+        <div class="nav-links">
+          <a class="nav-link active" href="#home" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="#pools" data-i18n="nav.pools">Pools</a>
+          <a class="nav-link" href="#mechanism" data-i18n="nav.multiplier">Multiplier</a>
+          <a class="nav-link" href="#create" data-i18n="nav.create">Create</a>
+          <a class="nav-link" href="#app" data-i18n="nav.app">App</a>
+          <a class="nav-link" href="#docs" data-i18n="nav.docs">Docs</a>
+        </div>
+        <div class="nav-actions">
+          <div class="language-switch" aria-label="Language switcher">
+            <button class="lang-btn active" type="button" data-lang="en">EN</button>
+            <button class="lang-btn" type="button" data-lang="zh">中</button>
+          </div>
+          <button class="btn btn-ghost" type="button" data-modal="wallet" data-i18n="nav.wallet">Connect Wallet</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">BEP-8056 EXPERIMENTAL PROTOCOL</div>
+        <h1 data-i18n="hero.title">The growth is veiled.</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Balance stays fixed. Only the multiplier moves.</p>
+        <div class="formula-badge" aria-label="Protocol formula"><span>V</span> = <span>ω</span> · <span>μ</span> / <span>1e18</span></div>
+        <div class="hero-cta">
+          <a href="#pools" class="btn btn-primary" data-i18n="hero.enter">Enter Pools</a>
+          <button class="round-btn" type="button" data-modal="app" aria-label="Launch app">↗</button>
+        </div>
+      </div>
+      <div class="orb-stage" aria-hidden="true">
+        <div class="veil-orb"></div>
+        <div class="orb-ring ring-a"></div>
+        <div class="orb-ring ring-b"></div>
+        <div class="orb-core"></div>
+      </div>
+      <div class="stats-dock">
+        <article class="stat-card"><span data-i18n="stats.pools">Pools</span><strong>12</strong></article>
+        <article class="stat-card"><span data-i18n="stats.wrapped">Total Wrapped</span><strong>847.3K</strong></article>
+        <article class="stat-card"><span data-i18n="stats.users">Participants</span><strong>4,821</strong></article>
+        <article class="stat-card"><span data-i18n="stats.buyback">Buyback BNB</span><strong>142.8 BNB</strong></article>
+      </div>
+    </section>
+
+    <section class="section" id="pools">
+      <div class="section-heading">
+        <div><span class="kicker" data-i18n="pools.kicker">Liquidity veil</span><h2 data-i18n="pools.title">Pool entry preview</h2></div>
+        <button class="btn btn-secondary" type="button" data-modal="create" data-i18n="pools.create">Create Pool</button>
+      </div>
+      <div class="pool-grid">
+        <article class="pool-card" data-pool="wVEIL #1">
+          <div class="card-top"><h3>wVEIL #1</h3><span>BSC · BEP-8056</span></div>
+          <div class="multiplier">396.769x</div><p class="mini-formula">V = ω · μ / 1e18</p>
+          <dl><div><dt>TVL</dt><dd>$428.9K</dd></div><div><dt data-i18n="pool.holders">Holders</dt><dd>1,842</dd></div><div><dt>24h</dt><dd class="positive">+13.8%</dd></div></dl>
+          <button class="btn btn-card" type="button" data-modal="pool" data-pool="wVEIL #1" data-i18n="pool.enter">Enter Pool</button>
+        </article>
+        <article class="pool-card" data-pool="wVEIL #2">
+          <div class="card-top"><h3>wVEIL #2</h3><span>BSC · BEP-8056</span></div>
+          <div class="multiplier">208.114x</div><p class="mini-formula">V = ω · μ / 1e18</p>
+          <dl><div><dt>TVL</dt><dd>$261.7K</dd></div><div><dt data-i18n="pool.holders">Holders</dt><dd>1,206</dd></div><div><dt>24h</dt><dd class="positive">+8.4%</dd></div></dl>
+          <button class="btn btn-card" type="button" data-modal="pool" data-pool="wVEIL #2" data-i18n="pool.enter">Enter Pool</button>
+        </article>
+        <article class="pool-card" data-pool="wVEIL #3">
+          <div class="card-top"><h3>wVEIL #3</h3><span>BSC · BEP-8056</span></div>
+          <div class="multiplier">88.523x</div><p class="mini-formula">V = ω · μ / 1e18</p>
+          <dl><div><dt>TVL</dt><dd>$156.7K</dd></div><div><dt data-i18n="pool.holders">Holders</dt><dd>973</dd></div><div><dt>24h</dt><dd class="positive">+5.9%</dd></div></dl>
+          <button class="btn btn-card" type="button" data-modal="pool" data-pool="wVEIL #3" data-i18n="pool.enter">Enter Pool</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="mechanism">
+      <div class="section-heading solo"><span class="kicker" data-i18n="mechanism.kicker">Protocol mechanics</span><h2 data-i18n="mechanism.title">How it works</h2></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-icon">ω</span><h3 data-i18n="mechanism.wrap.title">Wrap</h3><p data-i18n="mechanism.wrap.text">Wrap $WRAP into any pool and receive wTOKEN.</p></article>
+        <article class="step-card"><span class="step-icon">μ</span><h3 data-i18n="mechanism.flow.title">Flow</h3><p data-i18n="mechanism.flow.text">Protocol taxes continuously flow in, driving the multiplier upward.</p></article>
+        <article class="step-card"><span class="step-icon">V</span><h3 data-i18n="mechanism.ascend.title">Ascend</h3><p data-i18n="mechanism.ascend.text">Unwrap anytime for more $WRAP, or remain beneath the veil.</p></article>
+      </div>
+    </section>
+
+    <section class="section split-card" id="create">
+      <div><span class="kicker" data-i18n="create.kicker">Genesis pool</span><h2 data-i18n="create.title">Create your own wrapping pool</h2><p data-i18n="create.text">Set initial parameters and become the origin point for a new multiplier cycle.</p></div>
+      <button class="btn btn-primary" type="button" data-modal="create" data-i18n="create.button">Create Pool</button>
+    </section>
+
+    <section class="section split-card" id="app">
+      <div><span class="kicker" data-i18n="app.kicker">Full interface</span><h2 data-i18n="app.title">Launch the protocol app</h2><p data-i18n="app.text">Manage wrapping positions and watch multiplier flow in real time.</p></div>
+      <button class="btn btn-secondary" type="button" data-modal="app" data-i18n="app.button">Launch App</button>
+    </section>
+
+    <section class="section" id="docs">
+      <div class="section-heading solo"><span class="kicker" data-i18n="docs.kicker">Knowledge base</span><h2 data-i18n="docs.title">Protocol documents</h2></div>
+      <div class="docs-grid">
+        <a href="#" class="doc-link" data-i18n="docs.whitepaper">Whitepaper</a>
+        <a href="#" class="doc-link" data-i18n="docs.tech">Technical Docs</a>
+        <a href="#" class="doc-link" data-i18n="docs.faq">FAQ</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© 2026 VEIL Protocol</span><span>V = ω · μ / 1e18</span><span data-i18n="footer.tagline">The growth is veiled.</span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Close modal">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
